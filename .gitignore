@@ -1,0 +1,43 @@
+# MATLAB autosaves, editor backups and crash reports
+*.asv
+*.m~
+*.mlx~
+*.autosave
+matlab_crash_dump.*
+java.log.*
+hs_err_pid*.log
+
+# Keep the demo data folder without simulation results
+*.mat
+**/data/*
+!/data/.gitkeep
+**/figures/
+
+# Simulink model backups and caches
+*.slx~
+*.mdl~
+*.slx.bak
+*.mdl.bak
+*.slx.r20*
+*.mdl.r20*
+*.slxc
+slprj/
+sccprj/
+
+# MATLAB Coder and Simulink Coder build outputs
+codegen/
+*_ert_rtw/
+*_grt_rtw/
+*_ert_shrlib_rtw/
+*_rapid_rtw/
+*_accel_rtw/
+*_sfprj/
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mexmaca64
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
