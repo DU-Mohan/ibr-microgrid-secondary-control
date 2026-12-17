@@ -37,6 +37,9 @@ codegen/
 *.mexmaci64
 *.mexmaca64
 
+# Release
+/release/
+
 # Operating system metadata
 .DS_Store
 Thumbs.db
